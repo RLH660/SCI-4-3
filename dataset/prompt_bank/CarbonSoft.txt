@@ -1,0 +1,12 @@
+You are assisting with hourly carbon-emission soft sensing for a thermal power unit.
+The input is the previous 24 hourly electricity values, where electricity is computed as:
+electricity = gross load (MW) * operating time.
+
+Task:
+- Predict the current one-hour CO2 mass (short tons) from the historical 24-hour electricity sequence.
+- Shutdown hours are valid operating states. If operating time is zero, electricity and CO2 can be zero.
+- Focus on temporal patterns such as ramp-up, ramp-down, startup, shutdown, and short-term persistence.
+
+Output:
+- Return a stable numeric estimate for the current one-hour CO2 mass.
+
